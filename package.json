@@ -1,0 +1,20 @@
+{
+  "name": "deck-helper-skill",
+  "version": "1.0.0",
+  "description": "A Claude Code skill that builds persuasive sales / pitch / strategy decks using the 5-element strategic-narrative method from Andy Raskin's [*\"The Greatest Sales Deck I've Ever Seen\"*](https://medium.com/the-mission/the-greatest-sales-deck-ive-ever-seen-4f4ef3391ba0) (the Zuora deck).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-icons": "^5.6.0",
+    "sharp": "^0.34.5"
+  }
+}

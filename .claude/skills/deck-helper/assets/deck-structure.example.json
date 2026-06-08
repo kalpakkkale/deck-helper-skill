@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Winning in the Subscription Economy",
+    "company": "Zuora",
+    "audience": "VP/CFO at a product company facing flat sales",
+    "goal": "Close — adopt a subscription billing platform",
+    "presenter": "Account Executive",
+    "created": "2026-06-08"
+  },
+  "spine": {
+    "change": "Buyers now prefer paying for ongoing access over owning products outright — the subscription economy.",
+    "stakes": "Companies that adapt thrive; those that cling to one-time sales are going extinct.",
+    "promisedLand": "You launch new pricing in a day and grow predictable recurring revenue you can see months ahead.",
+    "magicGifts": "A unified subscriber record and flexible billing engine remove the obstacles to running recurring revenue at scale.",
+    "evidence": "Companies like [Customer] made the transition with us and now run their entire business on subscriptions."
+  },
+  "elements": [
+    {
+      "number": 1,
+      "name": "Name the Change",
+      "intent": "Open on an undeniable external shift so the prospect agrees instead of defending.",
+      "slides": [
+        {
+          "headline": "The Subscription Economy",
+          "body": "Across industries, customers increasingly want outcomes and access, not ownership.",
+          "evidence": ["Software, media, cars, even industrial equipment have shifted to recurring models."],
+          "visualNote": "World/market shift visual; the named term large on screen."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Winners and Losers",
+      "intent": "Use loss aversion — standing still must feel like the riskiest option.",
+      "slides": [
+        {
+          "headline": "A Mass Extinction",
+          "body": "Half the Fortune 500 from a generation ago no longer exist — many missed the shift.",
+          "evidence": ["Fortune 500 churn over recent decades."],
+          "visualNote": "Declining/extinction chart."
+        },
+        {
+          "headline": "And a New Set of Winners",
+          "body": "Upstarts built on subscriptions and incumbents who reinvented around them are pulling ahead.",
+          "bullets": ["Subscription-native challengers", "Reinvented legacy leaders"]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Tease the Promised Land",
+      "intent": "Paint the customer's desirable future — hard to reach without help, phrased as outcome not product.",
+      "slides": [
+        {
+          "headline": "What Winning Looks Like",
+          "body": "Imagine launching a new pricing model in a day and forecasting revenue months out.",
+          "bullets": [
+            "Change pricing without re-engineering billing",
+            "See and grow predictable recurring revenue",
+            "Never lose revenue to a billing error"
+          ],
+          "speakerNotes": "Note: every item is a customer outcome — Zuora is not named here."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Magic Gifts",
+      "intent": "Introduce each feature as the gift that clears a specific obstacle on the journey.",
+      "slides": [
+        {
+          "headline": "One Source of Subscriber Truth",
+          "obstacle": "Customer and billing data scattered across systems blocks recurring revenue at scale.",
+          "feature": "Unified subscriber record",
+          "body": "A single record of every customer, plan, and change — the foundation for crossing to the new world.",
+          "visualNote": "Old fragmented systems → one unified record."
+        },
+        {
+          "headline": "Pricing You Can Change on a Whim",
+          "obstacle": "Rigid billing makes new pricing a quarter-long engineering project.",
+          "feature": "Flexible billing engine",
+          "body": "Configure plans, tiers, and usage pricing without touching code, so you adapt as fast as the market."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Evidence",
+      "intent": "De-risk the journey with proof — customer stories first, demo only in context.",
+      "slides": [
+        {
+          "headline": "They Made the Crossing",
+          "body": "[Customer] moved from one-time sales to a subscription business and grew recurring revenue X% in Y months.",
+          "evidence": ["Before/after metrics", "Customer quote"],
+          "visualNote": "Customer logo + outcome metric."
+        },
+        {
+          "headline": "See It Work",
+          "body": "Live demo framed as the customer using the gifts to clear each obstacle — not a feature tour.",
+          "speakerNotes": "Always narrate the demo inside the Promised-Land story."
+        }
+      ]
+    }
+  ]
+}

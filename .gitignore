@@ -1,0 +1,10 @@
+# Node deps (only needed locally to run build-deck.js)
+node_modules/
+
+# Render artifacts from the PPTX QA pipeline
+*.pdf
+slide-*.jpg
+slide-*.png
+
+# OS cruft
+.DS_Store
