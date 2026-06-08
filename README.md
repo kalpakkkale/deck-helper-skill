@@ -38,14 +38,38 @@ the skill can emit any deck as this structure so it can be piped into slide gene
 (PPTX/Canva MCP tools), reviewed programmatically, or stored — the "updated data
 structure for integration with Claude Code" from the originating brief.
 
-## Install into Claude Code
+## Installing this skill
 
-This skill lives in the project's `.claude/skills/` (available when working in this
-repo). To make it available globally in every project, copy it to your user skills
-folder:
+Pick the path that matches how you want to use it. The skill is the
+`.claude/skills/deck-helper/` folder — nothing else in this repo is required.
+
+### A. Quick install (most people)
+
+Clone the repo and copy the skill into your **personal** skills folder so it's
+available in every project:
 
 ```bash
-cp -R ".claude/skills/deck-helper" ~/.claude/skills/
+git clone https://github.com/kalpakkkale/deck-helper-skill.git
+cp -R deck-helper-skill/.claude/skills/deck-helper ~/.claude/skills/
+```
+
+Works in Claude Code (CLI), the desktop app, and claude.ai.
+
+### B. Stay in sync with updates
+
+Symlink instead of copy, so a `git pull` updates your installed skill instantly:
+
+```bash
+git clone https://github.com/kalpakkkale/deck-helper-skill.git ~/repos/deck-helper-skill
+ln -s ~/repos/deck-helper-skill/.claude/skills/deck-helper ~/.claude/skills/deck-helper
+```
+
+### C. Use it inside one project only
+
+Commit the skill at the **project** level so everyone who clones that project gets it:
+
+```bash
+cp -R deck-helper-skill/.claude/skills/deck-helper your-project/.claude/skills/
 ```
 
 ## Use
@@ -58,3 +82,19 @@ In Claude Code, just ask — the skill triggers on intent:
 - "Turn this into the strategic-narrative format"
 
 Or invoke explicitly: `/deck-helper`.
+
+## Worked example
+
+This repo also includes a real deck built *by* the skill, *about* the skill, as a
+sample of its output:
+
+- `DECK.md` — the filled strategic-narrative outline.
+- `Deck-Helper-Skill.pptx` — the generated slides.
+- `build-deck.js` — the generator that produced the `.pptx`.
+
+To regenerate the slides yourself:
+
+```bash
+npm install          # pptxgenjs, react-icons, sharp
+node build-deck.js   # → Deck-Helper-Skill.pptx
+```
